@@ -1,7 +1,15 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trueconnect EXIM</title>
 <style>
 body{font-family:Arial;margin:0;background:#f3f6f8;color:#182431}header{background:linear-gradient(110deg,#12345a,#16834a);color:white;padding:24px 5%}main{max-width:1000px;margin:22px auto;padding:0 15px}.card{background:white;padding:20px;border-radius:12px;margin:14px 0}button{background:#12345a;color:white;border:0;padding:10px 15px;border-radius:7px;cursor:pointer}.tabs{display:flex;gap:8px;flex-wrap:wrap}input,textarea,select{width:100%;padding:9px;border:1px solid #ccd5dc;border-radius:6px;box-sizing:border-box}label{display:block;font-weight:bold;margin:9px 0 4px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.out{white-space:pre-wrap;background:#f3f7f5;padding:12px;margin-top:12px;border-left:4px solid #16834a}.hide{display:none}.note{font-size:13px;color:#52606d}
-</style></head><body><header><h1>Trueconnect EXIM</h1><p>Connecting Countries. Building Trust. | International Trade Assistant</p></header><main>
+</style></head><body><header>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:15px;">
+<div>
+<h1>Trueconnect EXIM</h1>
+<p>Connecting Countries. Building Trust. | International Trade Assistant</p>
+</div>
+<img src="/static/robot-exim.png" alt="AI EXIM Assistant" style="width:180px;height:130px;object-fit:contain;">
+</div>
+</header><main>
 <div class="tabs"><button onclick="tab('chat')">EXIM Assistant</button><button onclick="tab('cost')">Export Costing</button><button onclick="tab('docs')">Documents</button><button onclick="tab('lead')">Lead Evaluation</button></div>
 <section id="chat" class="card"><h2>Ask your EXIM Assistant</h2><textarea id="q" rows="4" placeholder="Example: I want to export rice from India to Oman. What should I check?"></textarea><br><br><button onclick="ask()">Ask</button><div id="a" class="out hide"></div></section>
 <section id="cost" class="card hide"><h2>Export Cost Calculator</h2><div class="grid">

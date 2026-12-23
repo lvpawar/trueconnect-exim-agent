@@ -3,12 +3,14 @@ from dotenv import load_dotenv
 from pathlib import Path
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from exim_engine import answer_question, calculate_export_cost, build_checklist, score_lead
 
 app = FastAPI(title="Trueconnect EXIM AI Assistant")
 BASE = Path(__file__).resolve().parent
 load_dotenv(BASE / ".env")
+app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
 
 class Chat(BaseModel):
     message: str = Field(min_length=2, max_length=5000)
